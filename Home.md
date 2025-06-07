@@ -52,6 +52,6 @@ Meet the team behind Alpha-Chats:
 - Known Issues: 2 (view dashboard)
 
 💬 "Alpha-Chats revolutionized our team communication with its seamless real-time features and developer-friendly API."
-— Happy User, TechCorp Inc.
+— Happy User, AlphaCoders Dev.
 
 
