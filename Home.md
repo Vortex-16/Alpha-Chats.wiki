@@ -19,16 +19,6 @@
 
 ---
 
-## Quick Links 🔗
-
-▶️ [Getting Started](Getting-Started)  
-📚 [Full Documentation](Documentation)  
-⚙️ [API Reference](API-Documentation)  
-🛠️ [Developer Guide](Development-Guide)  
-🚀 [Deployment](Deployment-Guide)  
-
----
-
 ## Installation ⚡
 
 ```bash
