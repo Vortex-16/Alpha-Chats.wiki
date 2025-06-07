@@ -54,12 +54,4 @@ Meet the team behind Alpha-Chats:
 💬 "Alpha-Chats revolutionized our team communication with its seamless real-time features and developer-friendly API."
 — Happy User, TechCorp Inc.
 
-**Key elements this includes:**
-1. Visual header with placeholder for your logo
-2. Feature matrix for quick scanning
-3. Important quick links
-4. Minimal installation snippet
-5. Support channels
-6. Contributor recognition
-7. Project status badge
-8. Testimonial-style quote
+
